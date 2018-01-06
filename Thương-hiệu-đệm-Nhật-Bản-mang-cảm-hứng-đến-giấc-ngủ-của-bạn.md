@@ -10,6 +10,7 @@ Với 2 dòng sản phẩm mới lạ cùng nhiều đặc tính nổi bật đ�
 Chiếc đệm Color Foam Original mang đến cảm giác điều hòa thân nhiệt vượt trội, bạn có thể sử dụng được sản phẩm này trong cả 4 mùa trong năm. Rất phù hợp với điều kiện thời tiết trong cả 4 mùa của Việt Nam. Việc sử dụng những sản phẩm này giúp cấu trúc xương của bạn được nâng đỡ một cách hoàn toàn tự nhiên, xua tan đi cảm giác đau nhức mỏi khi thức dậy, giúp giấc ngủ của bạn được ngon hơn cũng như các vùng lực được phân tán đồng đều trên khắp các vùng của cơ thể.
 
 Xem thêm: [Có gì đặc biệt trong chiếc đệm Foam Nhật Bản](https://github.com/demxinh/dem-nhat-ban/wiki/C%C3%B3-g%C3%AC-%C4%91%E1%BA%B7c-bi%E1%BB%87t-trong-chi%E1%BA%BFc-%C4%91%E1%BB%87m-Foam-Nh%E1%BA%ADt-B%E1%BA%A3n)
+
 Trong khi đó dòng sản phẩm đệm Color Foam Premium lại mang đến khả năng thông thoát khí vượt trội cùng cấu trúc dạng hở. Mang đến độ bền chắc chắn cho chiếc đệm. Bạn có thể sử dụng chúng trong suốt một thời gian dài mà không cần lo lắng đến hiện tượng sụt lún trên sản phẩm. Với nguyên liệu được làm từ thiên nhiên mang đến độ đàn hồi cao cùng cảm giác êm ái vượt trội phù hợp với mọi tư thế nằm mà bạn không phải lo đến tình trạng sụt lún. Các nguyên liệu tạo nên sản phẩm đều có nguồn gốc từ thiên nhiên và bạn có thể sử dụng chúng hàng ngày mà không cần lo lắng chúng có thể làm chức năng massage cùng với việc phân tán lực lên cơ thể bạn một cách đồng đều giúp kích thích khả năng tuần hoàn máu tốt hơn.
 
 ![Hình ảnh đệm Nhật Bản](https://demxinh.vn/dem/photo/2017/07/Dem-Color-Foam-Nhat-Ban-3.jpg)
